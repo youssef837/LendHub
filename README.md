@@ -2,8 +2,8 @@
 
 **Plateforme de prêt entre particuliers adossée à la blockchain Hedera**
 
-Projet de fin de module : Génie logiciel et développement web
-Année universitaire 2025-2026
+Projet de fin de module : web development
+Année universitaire 2026-2027
 
 ---
 
